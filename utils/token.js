@@ -1,0 +1,1 @@
+// Här sköter ni jsonwebtoken-funktioner som används i appen.

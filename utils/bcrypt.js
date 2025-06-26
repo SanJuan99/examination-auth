@@ -1,0 +1,1 @@
+// Här sköter ni bcrypt-funktioner som används i appen.
