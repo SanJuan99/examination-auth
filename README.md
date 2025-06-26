@@ -5,7 +5,9 @@ Denna examiniation ligger till grund för att komplettera auth-delen i kursen _B
 ## API dokumentation
 
 **Method** : `POST`
+
 **URL** : `/api/auth/register`
+
 **Body** :
 
 ```
@@ -21,7 +23,9 @@ Denna examiniation ligger till grund för att komplettera auth-delen i kursen _B
 <hr>
 
 **Method** : `POST`
+
 **URL** : `/api/auth/login`
+
 **Body** :
 
 ```
@@ -36,15 +40,21 @@ Denna examiniation ligger till grund för att komplettera auth-delen i kursen _B
 <hr>
 
 **Method** : `GET`
+
 **URL** : `/api/products`
+
 **Headers** : `Authorization : 'Bearer token'`
+
 **Description** : If token is accepted, a list of all products is returned
 
 <hr>
 
 **Method** : `POST`
+
 **URL** : `/api/products`
+
 **Headers** : `Authorization : 'Bearer token'`
+
 **Body** :
 
 ```
