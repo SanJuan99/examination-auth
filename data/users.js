@@ -1,4 +1,4 @@
-let users = [
+export let users = [
     {
         username: 'normaluser',
         password: 'normaluser',
